@@ -11,5 +11,5 @@ export const routing = defineRouting({
   // No prefix is added for the default locale ("as-needed").
   // For other configuration options, refer to the next-intl documentation:
   // https://next-intl.dev/docs/routing/configuration
-  localePrefix: 'as-needed',
+  localePrefix: sitecoreConfig.redirects?.appLocalePrefix || 'as-needed',
 });

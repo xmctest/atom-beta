@@ -43,6 +43,11 @@ const nextConfig: NextConfig = {
         destination: '/api/robots',
         locale: false,
       },
+      {
+        source: '/llms.txt',
+        destination: '/api/llms-txt',
+        locale: false,
+      },
     ];
   },
 };
